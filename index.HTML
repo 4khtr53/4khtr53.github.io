@@ -1,1 +1,84 @@
 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Latihan Matematika</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body class="main">
+
+    <main class="bg">
+
+        <!-- HALAMAN AWAL -->
+        <div id="halamanAwal">
+            <!-- judul dan input nama -->
+            <div class="judulWeb">
+                <h2>LATIHAN MATEMATIKA MANDIRI</h2>
+
+                <div class="inputNama">
+                    <div id="kotakfornama">
+                        <label for="nama">Nama:</label>
+                        <input class="inputGen" type="text" id="nama" placeholder="Masukkan Nama">
+                    </div>
+                </div>
+            </div>
+
+            <!-- pengaturan jumlah soal -->
+            <div class="setSoal">
+                <p>Atur jumlah soal :</p>
+
+                <button class="btnGen" id="kurang">-</button>
+                <span class="btnGen" id="jumlahSoal" >10</span>
+                <button class="btnGen" id="tambah">+</button>
+            </div>
+
+            <!-- pemilihan kesulitan -->
+            <div class="diff">
+                <button class="btnDiff">Easy</button>
+                <button class="btnDiff">Normal</button>
+                <button class="btnDiff">Hard</button>
+                <button class="btnDiff">Extreme</button>
+            </div>
+
+        </div>
+
+
+        <!-- HALAMAN SOAL -->
+        <div id="halamanSoal" hidden>
+
+            <h2>Halaman Soal</h2>
+            <button class="btnGen" id="backBtn">Back</button>
+            <p id="tingkatKesulitan"></p>
+            <p id="progressSoal"></p>
+            
+            
+            
+            <div id="theSoal"></div>
+
+            <input class="inputGen" type="number" id="jawabanUser" placeholder="Your answer">
+            <button class="btnGen" id="periksaJawaban" type="button">Periksa Jawaban</button>
+            <p id="feedback"></p>
+            <button class="btnGen" id="soalBerikutnya" type="button" hidden>Next</button>
+
+
+            <!-- hasil akhir -->
+            <div id="hasilAkhir" hidden>
+                <h2>Latihan Selesai!</h2>
+                <p id="skorAkhir"></p>
+
+                <button class="btnGen" id="backBtnEnd">Back to home</button>
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+</html>
+
+
+

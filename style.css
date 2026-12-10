@@ -1,1 +1,202 @@
 
+.main {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+.bg {
+    position: absolute;
+    width: 95%;
+    height: 90%;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+    background: #D9D9D9;
+    border-radius: 25px;
+
+}
+
+
+
+#halamanSoal {
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+
+
+.btnGen {
+    border: none;
+    border-radius: 20px;
+    padding: 12px;
+    font-family: inherit;
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+.inputGen {
+    border: none;
+    border-radius: 20px;
+    height: 18px;
+    font-family: inherit;
+    font-size: 14px;
+    padding: 12px;
+    cursor: pointer;
+}
+
+
+.judulWeb {
+    font-size: 1.5em;
+    position: absolute;
+    top: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+.inputNama {
+    position: absolute;
+    top: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 472px;
+    height: 80px;
+    background: #B8A07E;
+    border-radius: 25px;
+
+}
+
+
+#kotakfornama {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+
+.boxSetSoal {
+    font-size: 20px;
+    width: 332px;
+    height: 61px;
+    background: #D9D9D9;
+    border-radius: 25px;
+}
+
+
+
+.setSoal {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #CBBFBF;
+    border-radius: 25px;
+    padding: 25px;
+    display: flex;
+    gap: 15px;
+    border: none;
+    border-radius: 20px;
+    font-family: 'Courier New', Courier, monospace
+
+
+
+
+    /* display: grid;
+    gap: 15px;
+    grid-template-areas: 
+        "plus min"
+        "kali bagi"; */
+    
+}
+
+/* .plus {grid-area: plus;}
+.min {grid-area: min;}
+.kali {grid-area: kali;}
+.bagi {grid-area: bagi;} */
+
+
+.diff {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+
+.btnDiff {
+    width: min(497px, 80vw);
+    height: 37px;
+
+    border: none;
+    border-radius: 20px;
+
+    font-family: inherit;
+    font-size: 16px;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btnDiff:hover {
+    background-color: #B8A07E;
+    transform: scale(1.03);
+}
+
+
+
+.soal {
+    font-size: large;
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+
+.opsiAns {
+    display: grid;
+    gap: 15px;
+
+    grid-template-areas:
+        "a b"
+        "c d";
+
+    grid-template-columns: repeat(2, 120px);
+}
+
+.opsiAns button {
+    height: 50px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 18px;
+}
+
+
+
+
+[hidden] {
+    display: none !important;
+}
+
+
+
+
+
+
+
+
